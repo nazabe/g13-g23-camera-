@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/ani_layout" android:background="@drawable/dialog_rounded_shape" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxHeight="20.0dip" android:paddingStart="@dimen/size_20" android:paddingEnd="@dimen/size_20">
+        <ImageView android:id="@id/iv_hint" android:background="@color/white" android:visibility="gone" android:layout_width="15.0dip" android:layout_height="15.0dip" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/line_grey" android:gravity="start" android:id="@id/tv_title" android:layout_width="220.0dip" android:layout_height="wrap_content" android:paddingStart="10.0dip" />
+        <ImageView android:id="@id/iv_close" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/ic_close_black" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_display" android:layout_width="fill_parent" android:layout_height="@dimen/size_220" android:src="@drawable/test_avatar" android:scaleType="fitCenter" />
+    <TextView android:textSize="@dimen/dialog_text_size_17_sp" android:textColor="@android:color/system_accent1_600" android:gravity="start" android:id="@id/tv_item" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/size_5" android:text="@string/tutorial_dialog_welcome" android:lines="1" android:paddingStart="@dimen/size_20" android:paddingEnd="@dimen/size_20" />
+    <TextView android:textSize="@dimen/dialog_text_size_15_sp" android:textColor="@color/super_light_grey" android:gravity="start" android:id="@id/tv_detail" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/size_8" android:text="@string/tutorial_dialog_welcome_detail" android:paddingStart="@dimen/size_20" android:paddingEnd="@dimen/size_20" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/size_20" android:layout_marginTop="@dimen/size_5" android:layout_marginRight="@dimen/size_20">
+        <TextView android:textSize="@dimen/dialog_text_size_15_sp" android:textColor="@android:color/system_accent1_600" android:gravity="end" android:id="@id/tv_no" android:paddingTop="@dimen/size_10" android:paddingBottom="@dimen/size_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/size_60" android:text="@string/tutorial_dialog_not_now" android:layout_weight="1.0" />
+        <TextView android:layout_width="20.0dip" android:layout_height="2.0dip" />
+        <TextView android:textSize="@dimen/dialog_text_size_15_sp" android:textColor="@android:color/system_accent1_600" android:gravity="end" android:id="@id/tv_ok" android:paddingTop="@dimen/size_10" android:paddingBottom="@dimen/size_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/size_10" android:text="@string/tutorial_dialog_tour" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

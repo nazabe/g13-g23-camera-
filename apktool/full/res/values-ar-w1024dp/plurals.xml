@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">تم تحديد ⁦%1$d⁩ من الألبومات</item>
+        <item quantity="zero">تم تحديد ⁦%1$d⁩ من الألبومات</item>
+        <item quantity="one">تم تحديد ⁦%1$d⁩ من الألبومات</item>
+        <item quantity="two">تم تحديد ⁦%1$d⁩ من الألبومات</item>
+        <item quantity="few">تم تحديد ⁦%1$d⁩ من الألبومات</item>
+        <item quantity="many">تم تحديد ⁦%1$d⁩ من الألبومات</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">تم تحديد ⁦%1$d⁩ من المجموعات</item>
+        <item quantity="zero">تم تحديد ⁦%1$d⁩ من المجموعات</item>
+        <item quantity="one">تم تحديد ⁦%1$d⁩ من المجموعات</item>
+        <item quantity="two">تم تحديد ⁦%1$d⁩ من المجموعات</item>
+        <item quantity="few">تم تحديد ⁦%1$d⁩ من المجموعات</item>
+        <item quantity="many">تم تحديد ⁦%1$d⁩ من المجموعات</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="zero">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="one">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="two">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="few">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="many">تم تحديد ⁦%1$d⁩ من العناصر</item>
+    </plurals>
+</resources>

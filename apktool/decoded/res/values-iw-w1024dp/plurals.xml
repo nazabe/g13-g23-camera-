@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">נבחרו ⁦%1$d⁩ אלבומים</item>
+        <item quantity="one">נבחר אלבום ⁦%1$d⁩</item>
+        <item quantity="two">נבחרו ⁦%1$d⁩ אלבומים</item>
+        <item quantity="many">נבחרו ⁦%1$d⁩ אלבומים</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">נבחרו ⁦%1$d⁩ קבוצות</item>
+        <item quantity="one">נבחרה קבוצה ⁦%1$d⁩</item>
+        <item quantity="two">נבחרו ⁦%1$d⁩ קבוצות</item>
+        <item quantity="many">נבחרו ⁦%1$d⁩ קבוצות</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">נבחרו ⁦%1$d⁩ פריטים</item>
+        <item quantity="one">נבחר פריט ⁦%1$d⁩</item>
+        <item quantity="two">נבחרו ⁦%1$d⁩ פריטים</item>
+        <item quantity="many">נבחרו ⁦%1$d⁩ פריטים</item>
+    </plurals>
+</resources>

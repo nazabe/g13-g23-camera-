@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="bottom" android:id="@id/camera_controls" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.FaceView android:id="@id/face_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.android.camera.ui.PreviewLineView android:id="@id/preview_line_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.android.camera.ui.LevelerView android:id="@id/preview_leveler" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:circle_radius="4.0dip" app:line_angle="0" app:line_balance_color="#ffffb705" app:line_color="#ffffffff" app:line_length="150.0dip" app:line_size="1.0dip" app:line_style="straight" app:orientation="horizontal" />
+    <com.android.camera.ui.CircleRotateView android:id="@id/circle_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.android.camera.ui.RotateTextView android:textSize="80.0sp" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/tv_longshot" android:visibility="invisible" android:layout_width="120.0dip" android:layout_height="160.0dip" android:layout_marginBottom="@dimen/long_shot_blocker_height" />
+    <com.android.camera.ui.BackgroundRotateImageView android:layout_gravity="right" android:id="@id/infordatail_icon" android:visibility="invisible" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="115.0dip" android:src="@drawable/ic_infordetail_background" />
+    <LinearLayout android:orientation="vertical" android:id="@id/tab_mode_edit_layout" android:background="@color/black" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/tab_edit_layout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="60.0dip">
+            <TextView android:textSize="16.0dip" android:textColor="@color/white" android:layout_gravity="center|left" android:id="@id/camera_tab_edit_cancle" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/tab_edit_cancel" />
+            <TextView android:textSize="18.0dip" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/camera_tab_edit_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_edit_title" />
+            <TextView android:textSize="16.0dip" android:textColor="@color/white" android:layout_gravity="center|right" android:id="@id/camera_tab_edit_ok" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="@string/tab_edit_ok" />
+        </FrameLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/tip_text_white" android:layout_gravity="center" android:id="@id/camera_tab_edit_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" android:text="@string/tab_edit_tip" />
+        <com.android.camera.ui.tabedit.CameraTabEditView android:id="@id/CameraTabEditView" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="50.0dip" />
+    </LinearLayout>
+</FrameLayout>

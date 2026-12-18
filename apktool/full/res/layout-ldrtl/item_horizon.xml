@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/item_horizon_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/setting_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.5" android:layout_marginEnd="5.0dip" />
+    <TextView android:textSize="13.0dip" android:textColor="@drawable/textcolor_selector" android:gravity="center|left" android:layout_gravity="center_vertical" android:id="@id/setting_1" android:focusable="true" android:clickable="true" android:layout_width="30.0dip" android:layout_height="fill_parent" android:layout_weight="1.2" android:layout_marginStart="5.0dip" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="46.0dip" android:layout_height="fill_parent" android:layout_weight="2.0">
+        <TextView android:textSize="13.0dip" android:textColor="@drawable/textcolor_selector" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/setting_2" android:focusable="true" android:clickable="true" android:layout_width="20.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textSize="13.0dip" android:textColor="@drawable/textcolor_selector" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/setting_3" android:focusable="true" android:clickable="true" android:layout_width="20.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+    <TextView android:textSize="13.0dip" android:textColor="@drawable/textcolor_selector" android:gravity="center|right" android:layout_gravity="center_vertical" android:id="@id/setting_4" android:focusable="true" android:clickable="true" android:layout_width="20.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+</LinearLayout>

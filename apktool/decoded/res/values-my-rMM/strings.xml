@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="copy_email">အီးမေး(လ်)လိပ်စာ ကူးယူသည်</string>
+    <string name="copy_number">ဖုန်းနံပါတ်ကို ကူးယူသည်</string>
+    <string name="done">နောက်သို့ပြန်ရန်</string>
+    <string name="more_string">%1$s ​နောက်ထပ်….</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="pref_camera2_music_picker_entries">
+        <item>Inactivo</item>
+        <item>Activado</item>
+        <item>Desactivar</item>
+    </string-array>
+    <string-array name="pref_camera2_music_picker_entryvalues">
+        <item>Inactivo</item>
+        <item>Activado</item>
+        <item>Desactivar</item>
+    </string-array>
+    <string-array name="pref_camera2_restore_entries">
+        <item>activado</item>
+        <item>desactivado</item>
+    </string-array>
+    <string-array name="pref_camera2_time_watermark_entries">
+        <item>activado</item>
+        <item>desactivado</item>
+    </string-array>
+    <string-array name="pref_camera_ae_bracket_hdr_entryvalues">
+        <item>Desactivar</item>
+        <item>Bracketing de EA</item>
+    </string-array>
+    <string-array name="pref_camera_facerc_entryvalues">
+        <item>desactivado</item>
+        <item>activado</item>
+    </string-array>
+</resources>

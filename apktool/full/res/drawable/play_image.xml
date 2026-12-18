@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="200" android:drawable="@drawable/audio_spectrum_01" />
+    <item android:duration="200" android:drawable="@drawable/audio_spectrum_02" />
+    <item android:duration="200" android:drawable="@drawable/audio_spectrum_03" />
+    <item android:duration="200" android:drawable="@drawable/audio_spectrum_04" />
+    <item android:duration="200" android:drawable="@drawable/audio_spectrum_05" />
+    <item android:duration="200" android:drawable="@drawable/audio_spectrum_06" />
+    <item android:duration="200" android:drawable="@drawable/audio_spectrum_07" />
+    <item android:duration="200" android:drawable="@drawable/audio_spectrum_08" />
+</animation-list>

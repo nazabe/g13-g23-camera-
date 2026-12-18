@@ -1,0 +1,51 @@
+[
+  {
+    "eyeValue": 0,
+    "faceSlim": 0,
+    "chinSlim": 0,
+    "chinUpSlim": 0,
+    "chinMidSlim": 0
+  },
+  {
+    "eyeValue": 0.035,
+    "faceSlim": 0.02,
+    "chinSlim": 0.016,
+    "chinUpSlim": 0.022,
+    "chinMidSlim": 0.03
+  },
+  {
+    "eyeValue": 0.126,
+    "faceSlim": 0.02,
+    "chinSlim": 0.03,
+    "chinUpSlim": 0.032,
+    "chinMidSlim": 0.052
+  },
+  {
+    "eyeValue": 0.14,
+    "faceSlim": 0.024,
+    "chinSlim": 0.04,
+    "chinUpSlim": 0.048,
+    "chinMidSlim": 0.062
+  },
+  {
+    "eyeValue": 0.21,
+    "faceSlim": 0.026,
+    "chinSlim": 0.05,
+    "chinUpSlim": 0.06,
+    "chinMidSlim": 0.082
+  },
+  {
+    "eyeValue": 0.22,
+    "faceSlim": 0.028,
+    "chinSlim": 0.06,
+    "chinUpSlim": 0.07,
+    "chinMidSlim": 0.092
+  },
+  {
+    "eyeValue": 0.35,
+    "faceSlim": 0.028,
+    "chinSlim": 0.104,
+    "chinUpSlim": 0.082,
+    "chinMidSlim": 0.124
+  }
+]

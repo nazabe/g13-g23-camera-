@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/panel_content" android:background="@color/setting_background" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fl_drag_bg" android:background="@drawable/recycler_drag_bg" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:layout_marginTop="120.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="260.0dip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:overScrollMode="never" />
+    </LinearLayout>
+    <ImageButton android:id="@id/btn_reload" android:background="@android:color/transparent" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="200.0dip" android:src="@drawable/ic_reload" android:tint="@color/white" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+</RelativeLayout>

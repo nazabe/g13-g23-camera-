@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">Вибрано альбомів: %1$d</item>
+        <item quantity="one">Вибрано альбомів: %1$d</item>
+        <item quantity="few">Вибрано альбомів: %1$d</item>
+        <item quantity="many">Вибрано альбомів: %1$d</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">Вибрано груп: %1$d</item>
+        <item quantity="one">Вибрано груп: %1$d</item>
+        <item quantity="few">Вибрано груп: %1$d</item>
+        <item quantity="many">Вибрано груп: %1$d</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">Вибрано елементів: %1$d</item>
+        <item quantity="one">Вибрано елементів: %1$d</item>
+        <item quantity="few">Вибрано елементів: %1$d</item>
+        <item quantity="many">Вибрано елементів: %1$d</item>
+    </plurals>
+</resources>

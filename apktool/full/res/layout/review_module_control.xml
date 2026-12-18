@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.RotatableLayout android:layout_gravity="bottom" android:id="@id/intent_button_content" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.camera.ui.RotateImageView android:layout_gravity="bottom|center|right" android:id="@id/done_button" android:background="@drawable/bg_button_background" android:visibility="gone" android:layout_marginRight="@dimen/intent_photo_done_button_right_margin" android:src="@drawable/ic_check" android:scaleType="center" android:contentDescription="@string/accessibility_review_ok" style="@style/ReviewControlIcon" />
+    <com.android.camera.ui.RotateImageView android:layout_gravity="bottom|center|left" android:id="@id/btn_retake" android:background="@drawable/bg_button_background" android:visibility="gone" android:layout_marginLeft="@dimen/intent_photo_retake_button_left_margin" android:src="@drawable/ic_delete" android:scaleType="centerInside" android:contentDescription="@string/accessibility_review_retake" style="@style/ReviewControlIcon" />
+</com.android.camera.ui.RotatableLayout>

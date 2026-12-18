@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">Избрани се %1$d албуми</item>
+        <item quantity="one">Избран е %1$d албум</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">Избрани се %1$d групи</item>
+        <item quantity="one">Избрана е %1$d група</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">Избрани се %1$d ставки</item>
+        <item quantity="one">Избрана е %1$d ставка</item>
+    </plurals>
+</resources>

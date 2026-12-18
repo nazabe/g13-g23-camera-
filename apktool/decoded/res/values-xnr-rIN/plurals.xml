@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_selection">
+        <item quantity="other">चुणयो गये आईटमा जो टा</item>
+        <item quantity="one">चुणयो गये आईटमा जो टा</item>
+    </plurals>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d चुनेया</item>
+        <item quantity="one">%1$d चुनेया</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d चुनेया</item>
+        <item quantity="one">%1$d चुनेया</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d चुनेया</item>
+        <item quantity="one">%1$d चुनेया</item>
+    </plurals>
+    <plurals name="pref_camera_timer_entry">
+        <item quantity="other">%dएस</item>
+        <item quantity="one">1s</item>
+    </plurals>
+</resources>

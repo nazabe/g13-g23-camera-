@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#20000000" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/origin" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginTop="4.0dip" android:src="@drawable/ic_first_page_black_24dp" android:layout_alignParentTop="true" android:layout_marginStart="25.0dip" android:layout_alignParentStart="true" />
+    <ImageView android:id="@id/close" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginTop="4.0dip" android:src="@drawable/ic_clear_black_24dp" android:layout_alignParentTop="true" android:layout_marginEnd="25.0dip" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="18.0sp" android:textColor="#ffffb685" android:id="@id/filter_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="Hello World!" android:layout_above="@id/selector" android:layout_centerHorizontal="true" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/selector" android:layout_width="fill_parent" android:layout_height="84.0dip" android:layout_marginBottom="167.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/mode_hint_textsize" android:textColor="@color/text_white" android:id="@id/name" android:paddingLeft="@dimen/mode_text_marginRight" android:paddingTop="@dimen/mode_text_marginTop" android:paddingRight="@dimen/mode_text_marginRight" android:paddingBottom="@dimen/mode_text_marginTop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:textAlignment="center"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

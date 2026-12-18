@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/video_special_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/video_special_content" android:layout_width="fill_parent" android:layout_height="@dimen/shutter_button_size" android:layout_marginBottom="@dimen/shutter_offset">
+        <com.android.camera.PauseButton android:layout_gravity="center|right" android:id="@id/video_pause_bt" android:background="#00000000" android:visibility="gone" android:layout_width="@dimen/video_shutter_button_size" android:layout_height="@dimen/video_shutter_button_size" android:layout_marginRight="@dimen/bottom_thumb_margin_edge" android:src="@drawable/btn_pause_recording" android:scaleType="fitCenter" />
+        <com.android.camera.ui.RotateImageView android:layout_gravity="center|right" android:id="@id/video_snapshot" android:visibility="gone" android:layout_marginRight="@dimen/bottom_thumb_margin_edge" android:src="@drawable/ic_video_shutter" android:soundEffectsEnabled="false" style="@style/Large.Floating.ImageButton.SurfaceMain" />
+    </FrameLayout>
+    <View android:id="@id/flash_overlay" android:background="@android:color/black" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.0" />
+</FrameLayout>

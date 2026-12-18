@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="pref_camera2_48M_entries">
+        <item>uključeno</item>
+        <item>isključeno</item>
+    </string-array>
+    <string-array name="pref_camera2_auto_night_scene_entries">
+        <item>uključeno</item>
+        <item>isključeno</item>
+    </string-array>
+    <string-array name="pref_camera2_mono_only_entries">
+        <item>Uključen</item>
+        <item>Isključeno</item>
+    </string-array>
+    <string-array name="pref_camera2_music_picker_entries">
+        <item>U stanju mirovanja</item>
+        <item>Uključen</item>
+        <item>Isključeno</item>
+    </string-array>
+    <string-array name="pref_camera2_music_picker_entryvalues">
+        <item>U stanju mirovanja</item>
+        <item>Uključen</item>
+        <item>Isključeno</item>
+    </string-array>
+    <string-array name="pref_camera2_restore_entries">
+        <item>uključeno</item>
+        <item>isključeno</item>
+    </string-array>
+    <string-array name="pref_camera2_time_watermark_entries">
+        <item>uključeno</item>
+        <item>isključeno</item>
+    </string-array>
+    <string-array name="pref_camera2_trackingfocus_entries">
+        <item>Uključen</item>
+        <item>Isključeno</item>
+    </string-array>
+    <string-array name="pref_camera2_watermark_entries">
+        <item>uključeno</item>
+        <item>isključeno</item>
+    </string-array>
+    <string-array name="pref_camera_ae_bracket_hdr_entryvalues">
+        <item>Isključeno</item>
+        <item>AE-nosač</item>
+    </string-array>
+    <string-array name="pref_camera_facerc_entryvalues">
+        <item>isključeno</item>
+        <item>uključeno</item>
+    </string-array>
+    <string-array name="pref_camera_tsmakeup_entryvalues">
+        <item>Isključeno</item>
+        <item>Uključen</item>
+    </string-array>
+</resources>

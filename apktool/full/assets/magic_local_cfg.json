@@ -1,0 +1,307 @@
+{
+  "loadType": 3,
+  "id":"1",
+  "data": [
+    {
+      "name": "ar_category_collection",
+      "sourceType":3,
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "dujiaoshou.png"
+        },
+        {
+          "name": "",
+          "path": "heihudiejie.png"
+        }
+      ],
+      "value": [
+        "dujiaoshou.bundle",
+        "heihudiejie.bundle"
+      ]
+    },    {
+      "name": "ar_category_diy",
+      "sourceType":4,
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "dujiaoshou.png"
+        },
+        {
+          "name": "",
+          "path": "heihudiejie.png"
+        }
+      ],
+      "value": [
+        "dujiaoshou.bundle",
+        "heihudiejie.bundle"
+      ]
+    },
+    {
+      "name": "ar_category_animoji",
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "xiaozhu.png"
+        },
+        {
+          "name": "",
+          "path": "xiongmao.png"
+        },
+        {
+          "name": "",
+          "path": "baixiong.png"
+        },
+        {
+          "name": "",
+          "path": "huli.png"
+        },
+        {
+          "name": "",
+          "path": "heshang.png"
+        },
+        {
+          "name": "",
+          "path": "maotouying.png"
+        }
+      ],
+      "value": [
+        "animojipig.bundle",
+        "animojipanda.bundle",
+        "animojibear1.bundle",
+        "animojihuabao.bundle",
+        "animojimonk.bundle",
+        "animojimty.bundle"
+      ]
+    },
+    {
+      "name": "ar_category_mask",
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "chou.png"
+        },
+        {
+          "name": "",
+          "path": "dan.png"
+        },
+        {
+          "name": "",
+          "path": "jing.png"
+        },
+        {
+          "name": "",
+          "path": "mo.png"
+        },
+        {
+          "name": "",
+          "path": "sheng.png"
+        },
+        {
+          "name": "",
+          "path": "emo111.png"
+        },
+        {
+          "name": "",
+          "path": "xiaochou.png"
+        }
+      ],
+      "value": [
+        "chou.bundle",
+        "dan.bundle",
+        "jing.bundle",
+        "mo.bundle",
+        "sheng.bundle",
+        "emo111.bundle",
+        "xiaochou.bundle"
+      ]
+    },
+    {
+      "name": "ar_category_emoji",
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "maren.png"
+        },
+        {
+          "name": "",
+          "path": "shengqi.png"
+        },
+        {
+          "name": "",
+          "path": "weiquku.png"
+        },
+        {
+          "name": "",
+          "path": "xieyanmieshi2.png"
+        },
+        {
+          "name": "",
+          "path": "yaobai.png"
+        }
+      ],
+      "value": [
+        "maren.bundle",
+        "shengqi.bundle",
+        "weiquku.bundle",
+        "xieyanmieshi2.bundle",
+        "yaobai.bundle"
+      ]
+    },
+    {
+      "name": "ar_category_cosmetics",
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "hongxin.png"
+        },
+        {
+          "name": "",
+          "path": "huadian.png"
+        },
+        {
+          "name": "",
+          "path": "MZ_hongsedongzhuang.png"
+        },
+        {
+          "name": "",
+          "path": "MZ_hunxue.png"
+        },
+        {
+          "name": "",
+          "path": "MZ_xiha.png"
+        }
+      ],
+      "value": [
+       "hongxin.bundle",
+        "huadian.bundle",
+        "MZ_hongsedongtian.bundle",
+        "MZ_hunxue.bundle",
+        "MZ_xiha.bundle"
+      ]
+    },
+    {
+      "name": "ar_category_cute",
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "egaoxiaohuzi.png"
+        },
+        {
+          "name": "",
+          "path": "konglong.png"
+        },
+        {
+          "name": "",
+          "path": "heihudiejie.png"
+        },
+        {
+          "name": "",
+          "path": "littleprince.png"
+        },
+        {
+          "name": "",
+          "path": "shouhuiyj.png"
+        }
+      ],
+      "value": [
+        "egaoxiaohuzi.bundle",
+        "konglong.bundle",
+        "heihudiejie.bundle",
+        "littleprinces.bundle",
+        "shouhuiyj.bundle"
+      ]
+    },
+    {
+      "name": "ar_category_fashion",
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "bianhuanyanjing.png"
+        },
+        {
+          "name": "",
+          "path": "chengshishenshi.png"
+        },
+        {
+          "name": "",
+          "path": "motuo.png"
+        },
+        {
+          "name": "",
+          "path": "mc.png"
+        },
+        {
+          "name": "",
+          "path": "fadai.png"
+        }
+      ],
+      "value": [
+        "bianhuanyanjing.bundle",
+        "chengshishenshi.bundle",
+        "motuo.bundle",
+        "mc.bundle",
+        "fadai.bundle"
+      ]
+    },
+    {
+      "name": "ar_category_kuso",
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "ruhua.png"
+        },
+        {
+          "name": "",
+          "path": "luolidashu.png"
+        },
+        {
+          "name": "",
+          "path": "pingguotou.png"
+        },
+        {
+          "name": "",
+          "path": "fengmaozi.png"
+        }
+      ],
+      "value": [
+        "ruhua.bundle",
+        "luolidashu.bundle",
+        "pingguotou.bundle",
+        "fengmaozi.bundle"
+      ]
+    },
+    {
+      "name": "ar_category_scene",
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "kanbaozhi.png"
+        },
+        {
+          "name": "",
+          "path": "ganmao.png"
+        },
+        {
+          "name": "",
+          "path": "shizijun.png"
+        },
+        {
+          "name": "",
+          "path": "yindian.png"
+        },
+        {
+          "name": "",
+          "path": "mojinghaitan.png"
+        }
+      ],
+      "value": [
+        "kanbaozhi.bundle",
+        "ganmao.bundle",
+        "shizijun.bundle",
+        "yindian.bundle",
+        "mojinghaitan.bundle"
+      ]
+    }
+  ]
+}

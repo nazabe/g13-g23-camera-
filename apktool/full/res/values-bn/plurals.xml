@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_selection">
+        <item quantity="other">নির্বাচিত আইটেমগুলি মুছবেন?</item>
+        <item quantity="one">নির্বাচিত আইটেম মুছবেন?</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%dটি নতুন বিজ্ঞপ্তি</item>
+        <item quantity="one">%dটি নতুন বিজ্ঞপ্তি</item>
+    </plurals>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d টি নির্বাচিত হয়েছে</item>
+        <item quantity="one">%1$d টি নির্বাচিত হয়েছে</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d টি নির্বাচিত হয়েছে</item>
+        <item quantity="one">%1$d টি নির্বাচিত হয়েছে</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d টি নির্বাচিত হয়েছে</item>
+        <item quantity="one">%1$d টি নির্বাচিত হয়েছে</item>
+    </plurals>
+    <plurals name="pref_camera_timer_entry">
+        <item quantity="other">%dসেকেন্ড</item>
+        <item quantity="one">1সেকেন্ড</item>
+    </plurals>
+</resources>

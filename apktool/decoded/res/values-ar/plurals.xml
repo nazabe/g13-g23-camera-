@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_selection">
+        <item quantity="other">هل تريد حذف العناصر المحددة؟</item>
+        <item quantity="one">هل تريد حذف العنصر المحدد؟</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d إشعار جديد</item>
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+    </plurals>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">‏تم تحديد %1$d</item>
+        <item quantity="zero">‏تم تحديد %1$d</item>
+        <item quantity="one">‏تم تحديد %1$d</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">‏تم تحديد %1$d</item>
+        <item quantity="zero">‏تم تحديد %1$d</item>
+        <item quantity="one">‏تم تحديد %1$d</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">‏تم تحديد %1$d</item>
+        <item quantity="zero">‏تم تحديد %1$d</item>
+        <item quantity="one">‏تم تحديد %1$d</item>
+    </plurals>
+    <plurals name="pref_camera_timer_entry">
+        <item quantity="other">‏%d من الثواني</item>
+        <item quantity="one">ثانية واحدة</item>
+    </plurals>
+</resources>

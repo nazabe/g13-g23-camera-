@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_selection">
+        <item quantity="other">தேர்ந்தெடுக்கப்பட்டவற்றை நீக்கவா?</item>
+        <item quantity="one">தேர்வு செய்ததை நீக்கவா?</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d புதிய அறிவிப்புகள்</item>
+        <item quantity="one">%d புதிய அறிவிப்பு</item>
+    </plurals>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="one">%1$d தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="one">%1$d தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="one">%1$d தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="pref_camera_timer_entry">
+        <item quantity="other">%ds</item>
+        <item quantity="one">1s</item>
+    </plurals>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_selection">
+        <item quantity="other">Да се избришат избраните ставки?</item>
+        <item quantity="one">Да се избрише избраниот елемент?</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нови известувања</item>
+        <item quantity="one">%d ново известување</item>
+    </plurals>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">Избрани се %1$d</item>
+        <item quantity="one">Избран е %1$d</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">Избрани се %1$d</item>
+        <item quantity="one">Избрана е %1$d</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">Избрани се %1$d</item>
+        <item quantity="one">Избрана е %1$d</item>
+    </plurals>
+    <plurals name="pref_camera_timer_entry">
+        <item quantity="other">%d сек.</item>
+        <item quantity="one">1 сек.</item>
+    </plurals>
+</resources>

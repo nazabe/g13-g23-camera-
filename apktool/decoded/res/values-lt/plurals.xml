@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_selection">
+        <item quantity="other">Ištrinti pasirinktus elementus?</item>
+        <item quantity="one">Ištrinti pasirinktą elementą?</item>
+        <item quantity="few">Ištrinti pasirinktus elementus?</item>
+        <item quantity="many">Ištrinti pasirinktus elementus?</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d naujų pranešimų</item>
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+    </plurals>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d pasirinkti</item>
+        <item quantity="one">%1$d pasirinktas</item>
+        <item quantity="few">%1$d pasirinkta</item>
+        <item quantity="many">%1$d pasirinkta</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d pasirinkti</item>
+        <item quantity="one">%1$d pasirinktas</item>
+        <item quantity="few">%1$d pasirinkta</item>
+        <item quantity="many">%1$d pasirinkta</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d pasirinkti</item>
+        <item quantity="one">%1$d pasirinktas</item>
+        <item quantity="few">%1$d pasirinkta</item>
+        <item quantity="many">%1$d pasirinkta</item>
+    </plurals>
+    <plurals name="pref_camera_timer_entry">
+        <item quantity="other">%d sek.</item>
+        <item quantity="one">1 sek.</item>
+        <item quantity="few">%d sek.</item>
+        <item quantity="many">%d sek.</item>
+    </plurals>
+</resources>

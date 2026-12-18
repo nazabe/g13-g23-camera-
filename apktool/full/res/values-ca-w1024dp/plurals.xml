@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d àlbums seleccionats</item>
+        <item quantity="one">%1$d àlbum seleccionat</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d grups seleccionats</item>
+        <item quantity="one">%1$d grup seleccionat</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d elements seleccionats</item>
+        <item quantity="one">%1$d element seleccionat</item>
+    </plurals>
+</resources>

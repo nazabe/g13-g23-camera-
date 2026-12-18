@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">Vybráno %1$d alb</item>
+        <item quantity="one">Vybráno %1$d album</item>
+        <item quantity="few">Vybrána %1$d alba</item>
+        <item quantity="many">Vybráno %1$d alb</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">Vybráno %1$d skupin</item>
+        <item quantity="one">Vybrána %1$d skupina</item>
+        <item quantity="few">Vybrány %1$d skupiny</item>
+        <item quantity="many">Vybráno %1$d skupin</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">Vybráno %1$d položek</item>
+        <item quantity="one">Vybrána %1$d položka</item>
+        <item quantity="few">Vybrány %1$d položky</item>
+        <item quantity="many">Vybráno %1$d položek</item>
+    </plurals>
+</resources>

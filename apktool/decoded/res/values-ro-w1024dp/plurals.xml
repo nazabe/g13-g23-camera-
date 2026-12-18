@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d albume selectate</item>
+        <item quantity="one">%1$d album selectat</item>
+        <item quantity="few">%1$d albume selectate</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d grupuri selectate</item>
+        <item quantity="one">%1$d grup selectat</item>
+        <item quantity="few">%1$d grupuri selectate</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d elemente selectate</item>
+        <item quantity="one">%1$d element selectat</item>
+        <item quantity="few">%1$d elemente selectate</item>
+    </plurals>
+</resources>

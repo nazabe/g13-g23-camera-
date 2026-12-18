@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/toast_container" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/toast_title" android:paddingBottom="3.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/moto_camera_macro_toast_title" />
+    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/toast_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/moto_camera_macro_toast_message" />
+</LinearLayout>

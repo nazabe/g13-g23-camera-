@@ -1,0 +1,16 @@
+{
+  "loadType": 3,
+  "cfg": [
+    {
+      "name": "2D特效",
+      "id": "-4",
+      "level": 1,
+      "isSlider": 0,
+      "icon": "main_bottom_sticker_ic",
+      "thumbnail": "特效.png",
+      "className": "com.facechoc.ui.main.fragment.MainBottomFragment",
+      "value": [
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/activity_license" android:background="@color/license_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/topPanel" android:paddingLeft="@dimen/size_20" android:paddingRight="@dimen/size_20" android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <TextView android:textSize="15.0dip" android:textColor="@color/black" android:gravity="bottom|center|left" android:id="@id/license_title" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/settings_item_about_title_license" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/customPanel" android:layout_width="fill_parent" android:layout_height="690.0dip" android:layout_marginTop="2.0dip" android:layout_marginBottom="5.0dip">
+        <FrameLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <WebView android:id="@id/license_html" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/buttonPanel" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="@dimen/size_20" android:layout_marginRight="@dimen/size_20">
+        <TextView android:textSize="@dimen/dialog_text_size_15_sp" android:textColor="@color/brown" android:gravity="bottom|center|right" android:id="@id/license_ok" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/license_ok" />
+    </LinearLayout>
+</LinearLayout>

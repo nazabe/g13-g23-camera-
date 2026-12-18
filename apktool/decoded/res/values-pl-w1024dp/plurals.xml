@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">Wybrane albumy: %1$d</item>
+        <item quantity="one">%1$d wybrany album</item>
+        <item quantity="few">Wybrane albumy: %1$d</item>
+        <item quantity="many">Wybrane albumy: %1$d</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">Wybrano grupy: %1$d</item>
+        <item quantity="one">%1$d wybrana grupa</item>
+        <item quantity="few">Wybrano grupy: %1$d</item>
+        <item quantity="many">Wybrano grupy: %1$d</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">Wybrane elementy: %1$d</item>
+        <item quantity="one">%1$d wybrany element</item>
+        <item quantity="few">Wybrane elementy: %1$d</item>
+        <item quantity="many">Wybrane elementy: %1$d</item>
+    </plurals>
+</resources>

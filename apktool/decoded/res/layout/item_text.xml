@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="#ffdddddd" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/camera_list_setting_popup_title_text_size" android:textColor="@android:color/black" android:id="@id/text" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

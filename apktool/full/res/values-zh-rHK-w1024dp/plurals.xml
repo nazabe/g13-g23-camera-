@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_selection">
+        <item quantity="other">要删除所选内容吗？</item>
+    </plurals>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">已選取 %1$d 本相簿</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">已選取 %1$d 個群組</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">已選取 %1$d 個項目</item>
+    </plurals>
+    <plurals name="pref_camera_timer_entry">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+</resources>

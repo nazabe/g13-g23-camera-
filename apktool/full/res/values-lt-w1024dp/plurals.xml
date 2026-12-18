@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d albumai pasirinkti</item>
+        <item quantity="one">%1$d albumas pasirinktas</item>
+        <item quantity="few">%1$d albumai pasirinkti</item>
+        <item quantity="many">%1$d albumų pasirinkta</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d grupės pasirinktos</item>
+        <item quantity="one">%1$d grupė pasirinkta</item>
+        <item quantity="few">%1$d grupių pasirinkta</item>
+        <item quantity="many">%1$d grupių pasirinkta</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d elementai pasirinkti</item>
+        <item quantity="one">%1$d elementas pasirinktas</item>
+        <item quantity="few">%1$d elementai pasirinkti</item>
+        <item quantity="many">%1$d elementų pasirinkta</item>
+    </plurals>
+</resources>

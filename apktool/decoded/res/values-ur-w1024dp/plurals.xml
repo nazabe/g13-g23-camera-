@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">‏⁦%1$d⁩ البمز منتخب کی گئیں</item>
+        <item quantity="one">‏⁦%1$d⁩ البم منتخب کی گئی</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">‏⁦%1$d⁩ گروپس منتخب کئے گئے</item>
+        <item quantity="one">‏⁦%1$d⁩ گروپ منتخب کیا گیا</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">‏⁦%1$d⁩ اشیاء منتخب کی گئیں</item>
+        <item quantity="one">‏⁦%1$d⁩ شے منتخب کی گئی</item>
+    </plurals>
+</resources>

@@ -1,0 +1,25 @@
+.class Lorg/tensorflow/lite/support/metadata/ZipFile$ZipConstants;
+.super Ljava/lang/Object;
+.source "ZipFile.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/tensorflow/lite/support/metadata/ZipFile;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "ZipConstants"
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 435
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

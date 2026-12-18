@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="left" android:layout_gravity="left" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="50.0dip" android:layout_marginLeft="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:id="@id/recording_time" android:layout_marginLeft="0.0dip" android:text="@string/initial_recording_seconds" android:drawablePadding="5.0dip" style="@style/OnViewfinderLabel" />
+    <TextView android:textSize="12.0dip" android:gravity="center" android:id="@id/timelapse_time" android:visibility="invisible" android:layout_marginLeft="0.0dip" android:text="10:10" android:drawablePadding="5.0dip" style="@style/OnViewfinderLabel" />
+    <TextView android:textSize="12.0dip" android:gravity="center" android:id="@id/timelapse_x" android:visibility="invisible" android:layout_marginLeft="0.0dip" android:text="|8x" android:drawablePadding="5.0dip" style="@style/OnViewfinderLabel" />
+</LinearLayout>

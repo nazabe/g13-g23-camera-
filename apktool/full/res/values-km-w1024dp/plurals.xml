@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">បានជ្រើសរើសអាល់ប៊ុម %1$d</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">បានជ្រើសរើសក្រុម %1$d</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">បានជ្រើសរើសធាតុ %1$d</item>
+    </plurals>
+</resources>

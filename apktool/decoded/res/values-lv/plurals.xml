@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_selection">
+        <item quantity="other">Vai dzēst atlasītos vienumus?</item>
+        <item quantity="zero">Vai dzēst atlasītos vienumus?</item>
+        <item quantity="one">Vai dzēst atlasīto vienumu?</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d jauni paziņojumi</item>
+        <item quantity="zero">%d jaunu paziņojumu</item>
+        <item quantity="one">%d jauns paziņojums</item>
+    </plurals>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d atlasīti</item>
+        <item quantity="zero">%1$d atlasīti</item>
+        <item quantity="one">%1$datlasīti</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$datlasīti</item>
+        <item quantity="zero">%1$d atlasīti</item>
+        <item quantity="one">%1$d atlasīti</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$datlasīti</item>
+        <item quantity="zero">%1$datlasīti</item>
+        <item quantity="one">%1$datlasīti</item>
+    </plurals>
+    <plurals name="pref_camera_timer_entry">
+        <item quantity="other">%dsek.</item>
+        <item quantity="zero">%dsek.</item>
+        <item quantity="one">1 sek.</item>
+    </plurals>
+</resources>

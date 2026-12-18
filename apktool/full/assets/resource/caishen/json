@@ -1,0 +1,21 @@
+{
+    "stickerList": [{
+        "type": "sticker",
+        "centerIndexList": [51],
+        "offsetX": 0.0,
+        "offsetY": -1.1834,
+        "baseScale": 1.5,
+        "startIndex": 6,
+        "endIndex": 26,
+        "width": 1013,
+        "height": 405,
+        "frames": 2,
+        "action": 0,
+        "stickerName": "caishen",
+        "duration": 100,
+        "stickerLooping": 1,
+        "audioPath": "",
+        "audioLooping": 0,
+        "maxcount": 5
+    }]
+}

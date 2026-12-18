@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="array_preference_key_photo">
+        <item>pref_camera2_picturesize_key</item>
+        <item>pref_camera2_preview_line_key</item>
+        <item>pref_camera2_recordlocation_key</item>
+        <item>pref_camera2_watermark_key</item>
+        <item>pref_camera2_shutter_sound_key</item>
+        <item>pref_camera2_screen_capture_key</item>
+        <item>pref_camera2_vgesture_capture_key</item>
+        <item>pref_camera2_smile_capture_key</item>
+        <item>pref_camera2_timer_key</item>
+        <item>pref_camera2_facedetection_key</item>
+        <item>pref_camera2_selfiemirror_key</item>
+        <item>pref_camera2_auto_night_scene_key</item>
+        <item>pref_camera2_savepath_key</item>
+        <item>pref_camera2_scene_recognition_key</item>
+        <item>pref_camera2_48M_key</item>
+        <item>pref_camera2_20M_front_key</item>
+        <item>pref_camera2_20M_back_key</item>
+        <item>pref_camera2_restore_setting_key</item>
+        <item>pref_camera2_time_watermark_key</item>
+        <item>pref_camera2_video_arceis_key</item>
+    </string-array>
+    <string-array name="array_preference_key_video">
+        <item>pref_camera2_video_quality_key</item>
+        <item>pref_camera2_shutter_sound_key</item>
+        <item>pref_camera2_savepath_key</item>
+        <item>pref_camera2_hfr_key</item>
+        <item>pref_camera2_video_arceis_key</item>
+        <item>pref_camera2_restore_setting_key</item>
+        <item>pref_camera2_scene_recognition_key</item>
+        <item>pref_camera2_selfiemirror_key</item>
+        <item>pref_camera2_watermark_key</item>
+        <item>pref_camera2_time_watermark_key</item>
+        <item>pref_camera2_privacy_policy_key</item>
+    </string-array>
+    <string-array name="first_set_finger_gesture_entries">
+        <item>ke pẽ</item>
+        <item>ón kỹ ke</item>
+    </string-array>
+    <string-array name="pref_camera2_48M_entries">
+        <item>kã sa</item>
+        <item>krỹ ke kỹ nĩ</item>
+    </string-array>
+    <string-array name="pref_camera2_auto_night_scene_entries">
+        <item>kã sa</item>
+        <item>krỹ ke kỹ nĩ</item>
+    </string-array>
+    <string-array name="pref_camera2_initial_camera_entries">
+        <item>Bayer ki han fã</item>
+        <item>Ũn pir tỹvĩn</item>
+        <item>Rĩn ja</item>
+    </string-array>
+    <string-array name="pref_camera2_mono_only_entries">
+        <item>Kã sa</item>
+        <item>Nhyn ge</item>
+    </string-array>
+    <string-array name="pref_camera2_music_picker_entries">
+        <item>Keỹ keka nĩ</item>
+        <item>Kã sa ser</item>
+        <item>Nhyn ge</item>
+    </string-array>
+    <string-array name="pref_camera2_music_picker_entryvalues">
+        <item>Keỹ keka nĩ</item>
+        <item>Kã sa ser</item>
+        <item>Nhyn ge</item>
+    </string-array>
+    <string-array name="pref_camera2_quick_shot_id_entries">
+        <item>Ti nhin tá kỹmẽra</item>
+        <item>Ti rĩn ja ki kỹmẽra</item>
+        <item>Mãnu vẽsóki han fã</item>
+    </string-array>
+    <string-array name="pref_camera2_restore_entries">
+        <item>kã sa</item>
+        <item>krỹ ke kỹ nĩ</item>
+    </string-array>
+    <string-array name="pref_camera2_switch_entries">
+        <item>Kuge tỹ kã sa ka nĩ</item>
+        <item>Kuge tỹ krỹ ke ka nĩ</item>
+    </string-array>
+    <string-array name="pref_camera2_time_watermark_entries">
+        <item>kã sa</item>
+        <item>krỹ ke kỹ nĩ</item>
+    </string-array>
+    <string-array name="pref_camera2_trackingfocus_entries">
+        <item>Kã sa ser</item>
+        <item>Nhyn ge</item>
+    </string-array>
+    <string-array name="pref_camera2_watermark_entries">
+        <item>kã sa</item>
+        <item>krỹ ke kỹ nĩ</item>
+    </string-array>
+</resources>

@@ -1,0 +1,79 @@
+{
+  "loadType": 3,
+  "id": "1",
+  "data": [
+    {
+      "name": "ar_category_collection",
+      "sourceType":3,
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "dujiaoshou.png"
+        },
+        {
+          "name": "",
+          "path": "heihudiejie.png"
+        }
+      ],
+      "value": [
+        "dujiaoshou.bundle",
+        "heihudiejie.bundle"
+      ]
+    },
+      {
+      "name": "ar_category_diy",
+      "sourceType":4,
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "dujiaoshou.png"
+        },
+        {
+          "name": "",
+          "path": "heihudiejie.png"
+        }
+      ],
+      "value": [
+        "dujiaoshou.bundle",
+        "heihudiejie.bundle"
+      ]
+    },
+    {
+      "name": "ar_category_animoji",
+      "thumbnail_list": [
+        {
+          "name": "",
+          "path": "xiaozhu.png"
+        },
+        {
+          "name": "",
+          "path": "xiongmao.png"
+        },
+        {
+          "name": "",
+          "path": "baixiong.png"
+        },
+        {
+          "name": "",
+          "path": "huli.png"
+        },
+        {
+          "name": "",
+          "path": "heshang.png"
+        },
+        {
+          "name": "",
+          "path": "maotouying.png"
+        }
+      ],
+      "value": [
+        "animojipig.bundle",
+        "animojipanda.bundle",
+        "animojibear1.bundle",
+        "animojihuabao.bundle",
+        "animojimonk.bundle",
+        "animojimty.bundle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_selection">
+        <item quantity="other">Obrisati izabrane stavke?</item>
+        <item quantity="one">Obrisati odabranu stavku?</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d novih obavještenja</item>
+        <item quantity="one">%d novo obavještenje</item>
+        <item quantity="few">%d nova obavještenja</item>
+    </plurals>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d je odabrano</item>
+        <item quantity="zero">%1$d je odabrano</item>
+        <item quantity="one">%1$d je odabrano</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d je odabrano</item>
+        <item quantity="zero">%1$d je odabrano</item>
+        <item quantity="one">%1$d je odabrano</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d je odabrano</item>
+        <item quantity="zero">%1$d je odabrano</item>
+        <item quantity="one">%1$d je odabrano</item>
+    </plurals>
+    <plurals name="pref_camera_timer_entry">
+        <item quantity="other">%d sekundi</item>
+        <item quantity="one">1 sekunda</item>
+    </plurals>
+</resources>

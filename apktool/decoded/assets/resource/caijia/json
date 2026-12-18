@@ -1,0 +1,21 @@
+{
+    "stickerList": [{
+        "type": "sticker",
+        "centerIndexList": [62],
+        "offsetX": -0.0,
+        "offsetY": -0.3,
+        "baseScale": 3.0,
+        "startIndex": 60,
+        "endIndex": 64,
+        "width": 347,
+        "height": 378,
+        "frames": 2,
+        "action": 0,
+        "stickerName": "caijia",
+        "duration": 100,
+        "stickerLooping": 1,
+        "audioPath": "",
+        "audioLooping": 0,
+        "maxcount": 5
+    }]
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:icon="@mipmap/ic_launcher_video_camera" android:title="@string/launch_preferences"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/first_setting_preferences" android:key="switch_preference">
+        <com.android.camera.CustomSwitchPreference android:title="@string/pref_camera_recordlocation_title" android:key="pref_camera_recordlocation_key" />
+        <com.android.camera.CustomSwitchPreference android:title="@string/pref_sound_key_title" android:key="pref_capture_sound_key" />
+        <com.android.camera.CustomSwitchPreference android:title="@string/pref_screen_capture_title" android:key="pref_screen_capture" />
+        <com.android.camera.CustomSwitchPreference android:title="@string/pref_smile_capture_title" android:key="pref_smile_capture" />
+        <com.android.camera.CustomSwitchPreference android:title="@string/pref_burst_capture_title" android:key="pref_burst_capture" android:summary="@string/burst_capture_summary" />
+        <com.android.camera.CustomListPreference android:entries="@array/pref_camera_savepath_entries" android:title="@string/pref_camera_savepath_title" android:key="pref_camera_savepath_key" android:defaultValue="@string/pref_camera_savepath_default" android:entryValues="@array/pref_camera_savepath_entryvalues" />
+        <com.android.camera.CustomListPreference android:entries="@array/pref_camera_exposure_entries" android:title="@string/pref_exposure_title" android:key="pref_camera_exposure_key" android:defaultValue="@string/pref_exposure_default" android:entryValues="@array/pref_camera_exposure_entryvalues" />
+        <com.android.camera.CustomListPreference android:entries="@array/pref_camera_iso_entries" android:title="@string/pref_camera_iso_title" android:key="pref_camera_iso_key" android:defaultValue="@string/pref_camera_iso_default" android:entryValues="@array/pref_camera_iso_entryvalues" />
+        <com.android.camera.CustomListPreference android:entries="@array/pref_camera_whitebalance_entries" android:title="@string/pref_camera_whitebalance_title" android:key="pref_camera_whitebalance_key" android:defaultValue="@string/pref_camera_whitebalance_default" android:entryValues="@array/pref_camera_whitebalance_entryvalues" />
+        <com.android.camera.CustomListPreference android:entries="@array/pref_camera_saturation_entries" android:title="@string/pref_camera_saturation_title" android:key="pref_camera_saturation_key" android:defaultValue="@string/pref_camera_saturation_default" android:entryValues="@array/pref_camera_multilevel_entryvalues" />
+        <com.android.camera.CustomListPreference android:entries="@array/pref_camera_contrast_entries" android:title="@string/pref_camera_contrast_title" android:key="pref_camera_contrast_key" android:defaultValue="@string/pref_camera_contrast_default" android:entryValues="@array/pref_camera_multilevel_entryvalues" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/second_setting_preferences" android:key="list_preference_picturesize">
+        <com.android.camera.CustomListPreference android:entries="@array/pref_camera_picturesize_entries" android:title="@string/pref_camera_picturesize_title" android:key="pref_camera_picturesize_key" android:entryValues="@array/pref_camera_picturesize_entryvalues" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/self_capture_mode" android:key="list_preference_mirror_capture">
+        <com.android.camera.CustomSwitchPreference android:title="@string/pref_flip_mirror_capture_title" android:key="pref_flip_mirror_capture" />
+    </PreferenceCategory>
+</PreferenceScreen>

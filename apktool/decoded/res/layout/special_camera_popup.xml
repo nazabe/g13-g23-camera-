@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/special_camera_layout" android:background="@color/setting_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/special_top_blocker" android:background="@color/transparent" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/top_menu_margin_top" />
+    <RelativeLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/special_top" android:visibility="visible" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/camera_special_top_height">
+        <ImageView android:gravity="center_vertical" android:id="@id/specialmode_close" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginLeft="24.0dip" android:src="@drawable/ic_setting_back" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/camera_list_setting_popup_text_size" android:textColor="@android:color/white" android:gravity="center_vertical" android:id="@id/specialmode_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="64.0dip" android:text="@string/pref_camera_morespecialmode" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/camera_list_setting_popup_title_text_size" android:textColor="@android:color/white" android:gravity="center_vertical" android:id="@id/information_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_camera_informationtitle" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        <ImageView android:gravity="center_vertical" android:id="@id/specialmode_information" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="10.0dip" android:src="@drawable/ic_information" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:gravity="center_vertical" android:id="@id/tab_edit" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="60.0dip" android:src="@drawable/tab_edit_icon" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/scroll_information_layout" android:background="@color/black" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.core.widget.NestedScrollView android:id="@id/scroll_information" android:visibility="visible" android:scrollbars="vertical" android:fadingEdge="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="false">
+            <LinearLayout android:scrollbarStyle="outsideInset" android:orientation="vertical" android:id="@id/information_content" android:background="@color/black" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/tab_scroll_information" android:visibility="visible" android:scrollbars="vertical" android:fadingEdge="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/mode_tab_bottom_hight" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+            <GridLayout android:scrollbarStyle="outsideInset" android:orientation="horizontal" android:id="@id/special_camera_content" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:rowCount="6" android:columnCount="3" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">Fótu %1$d kuprã ka nỹtĩ</item>
+        <item quantity="one">Fótu kar nỹtĩj fã %1$d kuprẽg ka nĩ</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">"Vẽnh'e %1$d kuprãg ka nỹtĩ"</item>
+        <item quantity="one">"Vẽnh'e %1$d kuprãg ja"</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d kuprã ka nỹtĩ</item>
+        <item quantity="one">Nén ũ %1$d kuprẽg ja</item>
+    </plurals>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/setting_parent" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/setting_top" android:background="@android:color/black" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="1.0dip">
+        <ImageView android:id="@id/setting_close" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:src="@drawable/ic_setting_back" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/camera_list_setting_popup_text_size" android:textColor="@android:color/white" android:id="@id/setting_title" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pref_camera_setting" android:layout_centerHorizontal="true" />
+        <ImageView android:background="@drawable/list_divider" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <com.android.camera.ui.ParallaxListView android:orientation="vertical" android:id="@id/setting_scroll_list" android:background="@color/setting_background" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

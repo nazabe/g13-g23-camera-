@@ -1,0 +1,21 @@
+{
+    "stickerList": [{
+        "type": "sticker",
+        "centerIndexList": [51],
+        "offsetX": 0.0,
+        "offsetY": 0.15,
+        "baseScale": 1.8,
+        "startIndex": 6,
+        "endIndex": 26,
+        "width": 750,
+        "height": 376,
+        "frames": 2,
+        "action": 0,
+        "stickerName": "face",
+        "duration": 100,
+        "stickerLooping": 1,
+        "audioPath": "",
+        "audioLooping": 0,
+        "maxcount": 5
+    }]
+}

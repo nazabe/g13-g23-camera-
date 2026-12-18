@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">Odabrano albuma: %1$d</item>
+        <item quantity="one">%1$d album odabran</item>
+        <item quantity="few">Odabrano albuma: %1$d</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">Odabrano grupa: %1$d</item>
+        <item quantity="one">%1$d odabrana grupa</item>
+        <item quantity="few">Odabrano grupa: %1$d</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">Odabrano stavki: %1$d</item>
+        <item quantity="one">%1$d stavka odabrana</item>
+        <item quantity="few">Odabrano stavki: %1$d</item>
+    </plurals>
+</resources>

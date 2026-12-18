@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">" %1$d টি অ্যালবাম নির্বাচিত হয়েছে"</item>
+        <item quantity="one">" %1$d টি অ্যালবাম নির্বাচিত হয়েছে"</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d টি গ্রুপ নির্বাচিত হয়েছে</item>
+        <item quantity="one">%1$d টি গ্রুপ নির্বাচিত হয়েছে</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d টি আইটেম নির্বাচিত হয়েছে</item>
+        <item quantity="one">%1$d টি আইটেম নির্বাচিত হয়েছে</item>
+    </plurals>
+</resources>

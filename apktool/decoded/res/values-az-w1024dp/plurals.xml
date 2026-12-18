@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d albomlar seçildi</item>
+        <item quantity="one">%1$d albom seçildi</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d qruplar seçildi</item>
+        <item quantity="one">%1$d qrup seçildi</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d seçilmiş maddələr</item>
+        <item quantity="one">%1$d element seçildi</item>
+    </plurals>
+</resources>

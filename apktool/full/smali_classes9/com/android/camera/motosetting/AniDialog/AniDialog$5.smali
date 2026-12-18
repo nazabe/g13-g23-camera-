@@ -1,0 +1,109 @@
+.class Lcom/android/camera/motosetting/AniDialog/AniDialog$5;
+.super Ljava/lang/Object;
+.source "AniDialog.java"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnKeyListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/camera/motosetting/AniDialog/AniDialog;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/android/camera/motosetting/AniDialog/AniDialog;
+
+
+# direct methods
+.method constructor <init>(Lcom/android/camera/motosetting/AniDialog/AniDialog;)V
+    .locals 0
+
+    .line 213
+    iput-object p1, p0, Lcom/android/camera/motosetting/AniDialog/AniDialog$5;->this$0:Lcom/android/camera/motosetting/AniDialog/AniDialog;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onKey(Landroid/content/DialogInterface;ILandroid/view/KeyEvent;)Z
+    .locals 6
+
+    const/4 p1, 0x4
+
+    if-ne p2, p1, :cond_0
+
+    .line 216
+    invoke-virtual {p3}, Landroid/view/KeyEvent;->getAction()I
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    .line 217
+    iget-object p1, p0, Lcom/android/camera/motosetting/AniDialog/AniDialog$5;->this$0:Lcom/android/camera/motosetting/AniDialog/AniDialog;
+
+    invoke-virtual {p1}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p2
+
+    const p3, 0x7f120970
+
+    invoke-virtual {p2, p3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x3
+
+    iget-object p0, p0, Lcom/android/camera/motosetting/AniDialog/AniDialog$5;->this$0:Lcom/android/camera/motosetting/AniDialog/AniDialog;
+
+    .line 218
+    invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    const p2, 0x7f12096c
+
+    invoke-virtual {p0, p2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v4, 0x0
+
+    const/high16 v5, 0x43340000    # 180.0f
+
+    move-object v0, p1
+
+    .line 217
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/motosetting/AniDialog/AniDialog;->buildTourStep(Ljava/lang/String;ILjava/lang/String;FF)Lcom/android/camera/motosetting/AniDialog/AniBean;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Lcom/android/camera/motosetting/AniDialog/AniDialog;->dialogAnimation3(Lcom/android/camera/motosetting/AniDialog/AniBean;)V
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method

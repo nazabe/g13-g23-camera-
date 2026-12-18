@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d ஆல்பங்கள் தேர்ந்தெடுக்கப்பட்டன</item>
+        <item quantity="one">%1$d ஆல்பம் தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d குழுக்கள் தேர்ந்தெடுக்கப்பட்டன</item>
+        <item quantity="one">%1$d குழு தேர்ந்தெடுக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d உருப்படிகள் தேர்வுசெய்யப்பட்டன</item>
+        <item quantity="one">%1$d உருப்படி தேர்வுசெய்யப்பட்டது</item>
+    </plurals>
+</resources>

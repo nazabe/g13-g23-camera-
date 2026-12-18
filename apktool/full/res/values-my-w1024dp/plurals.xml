@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="number_of_albums_selected">
+        <item quantity="other">%1$d အယ်လ်ဘမ်များကို ရွေးထားသည်။</item>
+    </plurals>
+    <plurals name="number_of_groups_selected">
+        <item quantity="other">%1$d အဖွဲ့များကို ရွေးချယ်ထားသည်။</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d ပစ္စည်းများကို ရွေးချယ်ထားသည်။</item>
+    </plurals>
+</resources>
